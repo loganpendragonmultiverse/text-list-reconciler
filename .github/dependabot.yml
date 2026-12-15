@@ -54,7 +54,7 @@ updates:
   schedule:
     interval: weekly
     day: friday
-    time: 03:00
+    time: '03:00'
     timezone: Etc/UTC
   groups:
     codeql:
